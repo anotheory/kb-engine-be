@@ -1,0 +1,59 @@
+# Example Terraform Variables
+# Copy this file to terraform.tfvars and customize the values
+
+# AWS Configuration
+aws_region  = "ap-southeast-1"  # Bangkok region for Thai language support
+environment = "dev"             # dev, staging, or prod
+
+# Project Configuration
+project_name = "knowledge-management-system"
+
+# VPC Configuration
+vpc_cidr                 = "10.0.0.0/16"
+availability_zones_count = 2
+
+# Database Configuration (Development)
+db_instance_class           = "db.t3.micro"
+db_allocated_storage        = 20
+db_backup_retention_period  = 7
+db_deletion_protection      = false  # Set to true in production
+
+# OpenSearch Configuration (Development)
+opensearch_instance_type  = "t3.small.search"
+opensearch_instance_count = 2
+opensearch_ebs_volume_size = 20
+
+# Redis Configuration (Development)
+redis_node_type       = "cache.t3.micro"
+redis_num_cache_nodes = 1
+
+# Lambda Configuration
+lambda_runtime     = "nodejs18.x"
+lambda_memory_size = 1024
+lambda_timeout     = 900
+
+# S3 Configuration
+s3_versioning_enabled = true
+s3_lifecycle_noncurrent_version_expiration_days = 90
+
+# Thai Language Support
+thai_language_support = true
+thai_locale          = "th_TH.UTF-8"
+
+# Monitoring
+cloudwatch_log_retention_days = 7
+
+# API Gateway
+api_gateway_stage_name = "prod"
+
+# Production Configuration Example (uncomment and modify for production):
+# environment = "prod"
+# db_instance_class = "db.t3.medium"
+# db_allocated_storage = 100
+# db_deletion_protection = true
+# opensearch_instance_type = "t3.medium.search"
+# opensearch_instance_count = 3
+# opensearch_ebs_volume_size = 50
+# redis_node_type = "cache.t3.small"
+# lambda_memory_size = 2048
+# cloudwatch_log_retention_days = 30
