@@ -1,0 +1,19 @@
+Technical Requirements & Datasets
+
+คณะผู้จัดงานได้จัดเตรียมข้อมูล Knowledge Base ที่ผ่านการคัดแยกแล้ว ประกอบด้วย
+- Policies  ไฟล์ข้อความและ PDF 
+- ไฟล์รูปภาพและสื่ออินโฟกราฟิก
+
+Mandatory API Requirement
+
+ผู้เข้าแข่งขันทุกทีม จำเป็นต้อง พัฒนา API Endpoint เพื่อรองรับการทดสอบความแม่นยำอัตโนมัติ (Automated Testing) ตามมาตรฐานดังนี้
+
+HTTP Method:  POST
+Request Body Schema:
+{
+  "question": "ลูกค้าอาชีพทหาร สามารถกู้แคมเปญพิเศษได้หรือไม่"
+}
+Response Body Schema:
+{
+  "answer": "ได้"
+}

@@ -1,0 +1,16 @@
+# Exclude everything by default
+/*
+
+# But include .kiro/ and mission/ folders
+!/.kiro/
+!/.kiro/**
+!/mission/
+!/mission/**
+
+# Include .gitignore itself
+!/.gitignore
+
+# Standard exclusions
+.DS_Store
+*.log
+node_modules/

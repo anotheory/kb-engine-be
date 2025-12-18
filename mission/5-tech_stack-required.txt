@@ -1,0 +1,2 @@
+- Use AWS environment for the application (if possible)
+- Amazon Bedrock on AI model provider
